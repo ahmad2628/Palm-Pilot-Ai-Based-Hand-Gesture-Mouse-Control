@@ -31,8 +31,6 @@ Libraries (see `requirements.txt`):
 ## Installation
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
 
 # Windows
 py -3.10 -m venv gesture_env
